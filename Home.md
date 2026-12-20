@@ -1,7 +1,7 @@
-<img width="53" height="56" alt="schwoo" src="https://github.com/user-attachments/assets/b8084312-9b9c-4dfd-bfc9-8b1f4d22fcfd"/>
+<img width="530" height="110" alt="image" src="https://github.com/user-attachments/assets/9c80688b-dca5-4581-b605-2adbf7ab3055" />
 
-Welcome to the dagit wiki! 🟣
 ---
+
 **dagit** is a simple, free, no-account game engine which works in your browser and lets you make 2D games using images, sounds, scenes and the programming language egiscript.
 
 Page list 📄
