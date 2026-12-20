@@ -4,9 +4,7 @@
 
 **dagit** is a simple, free, no-account game engine which works in your browser and lets you make 2D games using images, sounds, scenes and the programming language egiscript.
 
-Page list 📄
+Page list
 ---
-- User interface
-- Assets
-- Scenes
+- [User interface](https://github.com/ImDevi/dagit/wiki/User-interface)
 - egiscript
