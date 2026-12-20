@@ -1,4 +1,4 @@
-<img width="107" height="112" alt="schwoo" src="https://github.com/user-attachments/assets/b8084312-9b9c-4dfd-bfc9-8b1f4d22fcfd"/>
+<img width="53" height="56" alt="schwoo" src="https://github.com/user-attachments/assets/b8084312-9b9c-4dfd-bfc9-8b1f4d22fcfd"/>
 
 Welcome to the dagit wiki! 🟣
 ---
