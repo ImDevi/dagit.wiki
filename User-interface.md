@@ -23,8 +23,8 @@ The screen is located in the top right of the UI. It displays the visual output 
 <img width="506" height="201" alt="image" src="https://github.com/user-attachments/assets/9f523cfb-342a-4618-810f-004fb4cd0880" />
 
 The asset manager is located in the bottom left of the UI, below the screen. It allows you to import images and audio files that can then be drawn on screen or played via the script editor. Pressing the "+" button opens the import UI.
-- The "x" button in the top-right corner of an asset lets you delete it.
-- The "⧉" button in the top-right corner of an asset lets you duplicate it.
+- The "x" button in the top-right corner of an asset deletes it.
+- The "⧉" button in the top-right corner of an asset duplicates it.
 - You can right-click assets to rename them. Two assets cannot have the same name. If you pick a name that is already in use, it will be suffixed with a number.
 - Assets are imported to specific scenes, not globally. Switching to a different scene will show the assets imported to that scene, not all assets in the game.
 
@@ -32,4 +32,4 @@ The asset manager is located in the bottom left of the UI, below the screen. It 
 <img width="728" height="105" alt="image" src="https://github.com/user-attachments/assets/062b8653-6e0c-4a9d-ae3f-75006c619887" />
 
 The scene manager is located in the bottom left of the UI, below the script editor. It allows you to create and switch scenes. Each scene can have its own backdrop and set of imported assets.
-- The "x" button in the top-right corner of a scene lets you delete it.
+- The "x" button in the top-right corner of a scene deletes it.
