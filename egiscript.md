@@ -17,6 +17,7 @@ draw ["schwoo"] (var1,var2)
 ```
 Each visual asset in the asset manager can only be drawn once per scene.
 
+
 Controlling objects
 ---
 Drawn objects can be controlled by commands such as **move**, **face**, **size**, **show**, **hide** or **layer**.
@@ -37,6 +38,70 @@ The **size** command resizes an object to a given percentage of its original siz
 size ["schwoo"] (100)
 size ["schwoo"] (150)
 ```
+The **show** and **hide** commands visually and functionally show and hide an object on the screen. The only argument for both of these commands is the object that is being hidden/shown.
+```
+show ["schwoo"]
+hide ["schwoo"]
+```
+The **layer** command changes the z-index of an object (placing it on a set numerical layer relative to other objects). For the command to take effect, all objects involved must have a defined layer.
+```
+layer ["schwoo"] 3
+```
+Variables and lists
+---
+Variables and lists can be created by writing an assignment operator (equals sign) between the name of the variable or list on the left and the value on the right. Strings must be wrapped in quotation marks - unquoted text will be treated as one variable inside another. Numerical values should not be wrapped in quotation marks. When defining a list, its entries must be separated by commas and wrapped inside curly brackets. Names of lists and variables cannot contain dots, spaces or commas.
+```
+myvar = 13
+myvar = "hello"
+myvar = anothervar
+```
+```
+mylist = {"entry1","entry2","entry3"}
+mylist = {myvar1,myvar2}
+```
+The value of a numerical variable can be increased or decreased by placing an addition or subtraction symbol before the assignment operator.
+```
+myvar += 1
+myvar -= 2
+```
+Numerical variables and list entries can calculate mathematical operations. The available operations are: addition (+), subtraction (-), multiplication (*), division (/) and exponentiation (^). Spaces are optional, but not recommended, as they may break the syntax in more complex operations. The values of individual variables or numbers can be rounded by prefixing them with a tilde when defining another variable.
+```
+myvar = 1+1
+myvar = 34^2/18
+newvar = ~myvar
+newvar = ~myvar + ~myothervar
+mylist = {~23.32984,12,50}
+```
+Variables and list entries can be used to extract symbols from strings or numerical values, combine them or combine individual symbols from them. To extract a symbol from a value, place square brackets immediately after the value, containing the index of the symbol to be extracted. Strings or individual symbols from them can be combined into one string using an addition operator (+). If a string is combined with a numerical value, the output will be undefined. Combining a numerical value with another numerical value will create addition. To combine the digits of multiple numbers, wrap each number in quotation marks to make it a string.
+```
+myvar = "word"[1]
+myvar = "word"[1] + "hello"
+myvar = var2[1] + 15
+mylist = {"word"[1],"hello"[3]}
+```
 
-WIP
+WIP: list operations (remove, add, replace commands), collecting mouse coordinates (+ related), 
+
+Scenes
+---
+
+Audio
+---
+
+Displays
+---
+
+Collecting input
+---
+
+Functions
+---
+
+Conditions
+---
+
+Flow control
+---
+
+Comments
 ---
