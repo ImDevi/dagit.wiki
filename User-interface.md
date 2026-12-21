@@ -31,4 +31,5 @@ The asset manager is located in the bottom left of the UI, below the screen. It 
 ## Scene manager
 <img width="728" height="105" alt="image" src="https://github.com/user-attachments/assets/062b8653-6e0c-4a9d-ae3f-75006c619887" />
 
-The scene manager is located in the bottom left of the UI, below the script editor. It allows you to create and switch scenes. Each scene has its own backdrop and its own set of imported assets.
+The scene manager is located in the bottom left of the UI, below the script editor. It allows you to create and switch scenes. Each scene can have its own backdrop and set of imported assets.
+- The "x" button in the top-right corner of a scene lets you delete it.
