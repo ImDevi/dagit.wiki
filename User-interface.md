@@ -11,7 +11,7 @@ The toolbar is located in the top-left of the dagit UI. It contains a Git button
 ## Script editor
 <img width="234" height="240" alt="image" src="https://github.com/user-attachments/assets/5b13268b-c4ea-4090-bf56-9d4d4c83739a" />
 
-The script editor is located on the left side of the UI, above the scene manager. It allows you to write code in the egiscript programming language.
+The script editor is located on the left side of the UI, above the scene manager. It allows you to write code in the [egiscript](https://github.com/ImDevi/dagit/wiki/egiscript) programming language.
 
 ## Screen
 <img width="284" height="171" alt="image" src="https://github.com/user-attachments/assets/f0c12a32-41ec-4d25-bb1e-f1f3a96175a3" />
