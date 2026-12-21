@@ -14,3 +14,4 @@ Update roadmap
 - Finished Wiki
 - Conditions to check if an object is outside the screen
 - Standardized round bracket syntax
+- Setting variables to the direction/position of an object
