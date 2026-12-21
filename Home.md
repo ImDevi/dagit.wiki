@@ -7,4 +7,10 @@
 Page list
 ---
 - [User interface](https://github.com/ImDevi/dagit/wiki/User-interface)
-- egiscript
+- [egiscript](https://github.com/ImDevi/dagit/wiki/egiscript)
+
+Update roadmap
+---
+- Finished Wiki
+- Conditions to check if an object is outside the screen
+- Standardized round bracket syntax
