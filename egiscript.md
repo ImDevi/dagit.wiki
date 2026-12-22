@@ -79,6 +79,13 @@ myvar = "word"[1] + "hello"
 myvar = var2[1] + 15
 mylist = {"word"[1],"hello"[3]}
 ```
+Variables and list entries can be used as random number generators. To make a variable or list pick a random number, place two or three dots with no spaces between two numbers that define the range.
+```
+myvar = 2..4
+myvar = 4...10
+mylist = {2..3,4}
+```
+
 Variables and lists can be used to collect mouse position, text input and the current date by setting their values to **gather values** - all start with two letters and a dot. `io.read` is used to collect the user's latest answer to an `ask` command. `td.year`, `td.month` and `td.day` are used to collect the current year, month and date respectively. `mp.mousex` and `mp.mousey` collect the X and Y coordinates of the player's mouse on the screen. `ls.LISTNAME` collects the number of entries in a previously created list.
 ```
 var = io.read
@@ -172,9 +179,21 @@ else ifv (var) = 3
 say ["schwoo"] "the variable says 3"
 ```
 ifc, ifv, ift, ifk, ifs, ifl, ifp
-while
-not
-not while / while not
+
+To make a condition block run forever, add `while` at the beginning of the condition stack. To make a condition block check for the opposite of a condition, add `not` at the beginning of the condition stack. Both can be combined as either `not while` or `while not`.
+```
+while ifk "a"
+ifv (gameRun) = 1
+move ["schwoo"] x -10
+else ifv (gameRun) = 0
+stop
+```
+```
+while not ift ("apple") ("bowl")
+move ["apple"] y -5
+else
+stop
+```
 
 Flow control
 ---
