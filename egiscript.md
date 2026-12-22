@@ -208,6 +208,7 @@ The `ifv` condition compares two variables, or a variable and a number. The vari
 ifv (myvar) = 5
 ifv 15 > (myvar)
 ```
+The `ift` condition checks if two objects are touching or if an object is touching the edge of the screen. Both objects must be wrapped in round brackets and quotation marks. A variable can be used in place of an object. `edge` without brackets or quotation marks can be used instead to check if an object is touching the edge.
 
 ift, ifk, ifs, ifl, ifp
 
