@@ -178,7 +178,6 @@ say ["schwoo"] "the variable says 2"
 else ifv (var) = 3
 say ["schwoo"] "the variable says 3"
 ```
-ifc, ifv, ift, ifk, ifs, ifl, ifp
 
 To make a condition block run forever, add `while` at the beginning of the condition stack. To make a condition block check for the opposite of a condition, add `not` at the beginning of the condition stack. Both can be combined as either `not while` or `while not`.
 ```
@@ -194,6 +193,23 @@ move ["apple"] y -5
 else
 stop
 ```
+
+The `ifc` condition checks if an object is clicked. When combined with `while`, it checks if the player is holding their mouse down on an object. An additional argument can be added to check if the left or right mouse button is being used - `left` or `right` wrapped in round brackets.
+```
+ifc ["guy"]
+say ["guy"] "clicked!"
+```
+```
+while ifc ["guy"] (right)
+say ["guy"] "you're holding RMB!"
+```
+The `ifv` condition compares two variables, or a variable and a number. The variables or numbers being compared have to be separated by a comparison symbol (=, > or <). Variables have to be wrapped in round brackets.
+```
+ifv (myvar) = 5
+ifv 15 > (myvar)
+```
+
+ift, ifk, ifs, ifl, ifp
 
 Flow control
 ---
