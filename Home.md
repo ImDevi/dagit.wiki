@@ -8,6 +8,7 @@ Page list
 ---
 - [User interface](https://github.com/ImDevi/dagit/wiki/User-interface)
 - [egiscript](https://github.com/ImDevi/dagit/wiki/egiscript)
+- [Changelog](https://github.com/ImDevi/dagit/wiki/Changelog)
 
 Update roadmap
 ---
