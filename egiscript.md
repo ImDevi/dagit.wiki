@@ -203,14 +203,36 @@ say ["guy"] "clicked!"
 while ifc ["guy"] (right)
 say ["guy"] "you're holding RMB!"
 ```
-The `ifv` condition compares two variables, or a variable and a number. The variables or numbers being compared have to be separated by a comparison symbol (=, > or <). Variables have to be wrapped in round brackets.
+The `ifv` condition compares two variables, or a variable and a number. The variables or numbers being compared have to be separated by a comparison symbol (=, >, <, >=, <=). Variables have to be wrapped in round brackets.
 ```
 ifv (myvar) = 5
-ifv 15 > (myvar)
+ifv 15 >= (myvar)
 ```
-The `ift` condition checks if two objects are touching or if an object is touching the edge of the screen. Both objects must be wrapped in round brackets and quotation marks. A variable can be used in place of an object. `edge` without brackets or quotation marks can be used instead to check if an object is touching the edge.
-
-ift, ifk, ifs, ifl, ifp
+The `ift` condition checks if two objects are touching or if an object is touching the edge of the screen. Names of objects must be wrapped in round brackets and quotation marks. A variable can be used in place of an object. `edge` without brackets or quotation marks can be used instead to check if an object is touching the edge.
+```
+ift ("bowl") ("apple")
+ift ("apple") edge
+```
+The `ifk` condition checks if the player has pressed a key on their keyboard. The name of the key has to be in quotation marks. The available keys are: 26 letter keys, numbers 0-9, `-`, `=`, `[`, `]`, `\`, `;`, `'`, `,`, `.`, `/`, `~`, shift, enter, tab, alt, space and arrow keys (`up`, `down`, `left`, `right`). The condition can also check for any key press if `any` is used as the target key. A variable can be used instead of a key name.
+```
+ifk ("a")
+ifk (keyvar)
+```
+The `ifs` condition checks if an object is touching a specific color on another object or the backdrop. The arguments in `ifs` are the HEX code, which must be preceded by a hash, and the object. The HEX code does not require quotation marks because it is technically treated as a numerical value. Both the color and object can be replaced with variables.
+```
+ifs ["schwoo"] (#ff0000)
+ifs [object] (color)
+```
+The `ifl` condition checks if a list contains an entry that matches a given value. The arguments in `ifl` are the name of the list and the value to search for. Both must be provided inside round brackets and quotation marks, and can be replaced with variables.
+```
+ifl ["mylist"] ("hello")
+ifl [listvar] (myvar)
+```
+The `ifp` condition checks if an object is at a specific position on the grid. The arguments in `ifp` are the name of the object in quotation marks inside square brackets and the expected coordinates in round brackets, separated by a comma. The position and object can be replaced with variables.
+```
+ifp ["schwoo"] (0,0)
+ifp [myobj] (var1,var2)
+```
 
 Flow control
 ---
