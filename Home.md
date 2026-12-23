@@ -12,7 +12,7 @@ Page list
 
 Update roadmap
 ---
-- Finished Wiki
+- Finished Wiki ✅
 - Conditions to check if an object is outside the screen
 - Standardized round bracket syntax
 - Setting variables to the direction/position of an object
@@ -20,3 +20,4 @@ Update roadmap
 - Separate ls.add and ls.rep commands (add & replace)
 - Renamable scenes
 - Commands to stop all audio
+- Effect command [syntax: effect ["sprite"] ("effect-name") (intensity)]
